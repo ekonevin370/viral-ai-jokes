@@ -1,17 +1,16 @@
 #!/usr/bin/env python3
 """Write one original one-line joke to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR).
 
-The joke: you ask an AI to write the funniest one-line joke ever, it
-quotes you a subscription price, and the punchline is that you're the
-one still paying for it. Setup, turn, payoff in the last words.
+The joke: an AI finally proves it can pass as human — not by writing
+poetry, but by doing the most human thing imaginable: leaving a
+message on read for hours and answering with a single letter.
 """
 
 import os
 
 JOKE = (
-    "I asked my AI to write the funniest one-line joke ever, and it "
-    "replied: 'Sure \u2014 that'll be $20 a month,' and the joke is that "
-    "I'm still paying for it."
+    "My AI finally passed the Turing test: it left my message on "
+    "read for three hours, then replied 'k'."
 )
 
 MAX_CHARS = 280
